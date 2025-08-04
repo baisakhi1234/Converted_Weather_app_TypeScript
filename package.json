@@ -1,0 +1,18 @@
+{
+  "name": "converted_weather_app",
+  "version": "1.0.0",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["weather", "typescript", "api"],
+  "author": "",
+  "license": "ISC",
+  "description": "Weather app converted from JavaScript to TypeScript with OpenWeatherMap API integration",
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "typescript": "^5.9.2"
+  }
+}
